@@ -29,6 +29,5 @@ prompts influence AI-generated responses.
 
 ## Tools
 
-- Generative AI
-- Python
+- Generative AI (for learning and exploring )
 - GitHub
