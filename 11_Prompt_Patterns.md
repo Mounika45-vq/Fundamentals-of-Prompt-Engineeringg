@@ -7,24 +7,28 @@ Prompt Patterns are reusable structures or approaches for writing prompts to sol
 ## 2. Common Prompt Patterns
 
 ### A. Persona Pattern
+
 Assign a specific role to AI.
 
 Example:
 Act as a Python teacher and explain functions to a beginner.
 
 ### B. Template Pattern
+
 Ask AI to follow a fixed structure.
 
 Example:
 Explain a topic using Definition, Features, Example, and Applications.
 
 ### C. Step-by-Step Pattern
+
 Ask AI to explain a task in an ordered sequence.
 
 Example:
 Explain how to create a Python program step by step.
 
 ### D. Question Refinement Pattern
+
 Ask AI to improve a question.
 
 Example:
